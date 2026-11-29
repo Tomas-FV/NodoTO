@@ -6,3 +6,4 @@ backup/
 .venv/
 .env.example
 staticfiles/
+CODEX.md
